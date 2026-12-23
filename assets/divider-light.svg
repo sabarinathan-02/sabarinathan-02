@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="g-light" x1="-1200" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="16%" stop-color="#4F46E5"/>
+      <stop offset="30%" stop-color="#0EA5E9"/>
+      <stop offset="42%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="66%" stop-color="#4F46E5"/>
+      <stop offset="80%" stop-color="#0EA5E9"/>
+      <stop offset="92%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="clip-light">
+      <rect x="0" y="0" width="1200" height="12" rx="1.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-light)">
+    <g>
+      <rect x="-1200" y="4.75" width="2400" height="2.5" fill="url(#g-light)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="2.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

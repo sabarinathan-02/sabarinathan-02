@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="CSES">
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="#242938" stroke="#3E4C63" stroke-width="1.5"/>
+  <g fill="none" stroke="#F0F6FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- C -->
+    <path d="M20.6 12.6 A4.7 4.5 0 1 0 20.6 18.8"/>
+    <!-- S -->
+    <path d="M35.1 12.8 C34.5 10.6 27.6 10.6 27.6 13.4 C27.6 15.8 35.5 15.2 35.5 17.9 C35.5 20.8 28.0 20.8 27.3 18.5"/>
+    <!-- E -->
+    <path d="M20.5 27.8 H12.5 V36.8 H20.5 M12.5 32.3 H19.2"/>
+    <!-- S -->
+    <path d="M35.1 29.4 C34.5 27.2 27.6 27.2 27.6 30.0 C27.6 32.4 35.5 31.8 35.5 34.5 C35.5 37.4 28.0 37.4 27.3 35.1"/>
+  </g>
+</svg>

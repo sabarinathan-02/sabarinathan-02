@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="g-dark" x1="-1200" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="12.5%" stop-color="#6B75FF"/>
+      <stop offset="25%" stop-color="#3FC4FA"/>
+      <stop offset="37.5%" stop-color="#EEFCFF"/>
+      <stop offset="44%" stop-color="#9BEAF9"/>
+      <stop offset="50%" stop-color="#7B61FF"/>
+      <stop offset="62.5%" stop-color="#6B75FF"/>
+      <stop offset="75%" stop-color="#3FC4FA"/>
+      <stop offset="87.5%" stop-color="#EEFCFF"/>
+      <stop offset="94%" stop-color="#9BEAF9"/>
+      <stop offset="100%" stop-color="#7B61FF"/>
+    </linearGradient>
+    <filter id="glow-dark" x="-1%" y="-100%" width="102%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clip-dark">
+      <rect x="0" y="0" width="1200" height="12" rx="1.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-dark)">
+    <g>
+      <rect x="-1200" y="4.5" width="2400" height="3" fill="url(#g-dark)" opacity="0.45" filter="url(#glow-dark)"/>
+      <rect x="-1200" y="4.75" width="2400" height="2.5" fill="url(#g-dark)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="2.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
